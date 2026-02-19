@@ -1,1 +1,1 @@
-print("Bienvenidos al sistema de gestión")
+print("version en desarollo")
