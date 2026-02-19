@@ -1,1 +1,2 @@
-print("Bienvenidos al sistema de gestión")
+print("version en desarollo")
+print("esta es una  nueva linea")
